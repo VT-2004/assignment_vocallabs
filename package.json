@@ -1,0 +1,15 @@
+{
+  "name": "outreach-pipeline",
+  "version": "3.0.0",
+  "description": "Automated cold-outreach pipeline: Ocean.io → Prospeo → Email Finder → Brevo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.0.0",
+    "readline-sync": "^1.4.10"
+  }
+}
